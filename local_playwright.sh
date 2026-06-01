@@ -20,6 +20,7 @@ run() {
         --name "${CONTAINER_NAME}" \
         --init \
         --ipc=host \
+        --add-host host.docker.internal:host-gateway \
         -p 127.0.0.1:3000:3000 \
         -p 127.0.0.1:6080:6080 \
         -p 127.0.0.1:5900:5900 \
